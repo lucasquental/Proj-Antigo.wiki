@@ -5,9 +5,6 @@ Grupo composto por:
 
 Objetivo: Reduzir o tempo de entrega e otimizar operações da fabrica de pizzas.
 
-
- 
-
  A Pizza-Express é uma cadeia de 40 lojas, para realizar suas operação são necessarios:
 - Itens e preços
 - Taxas envolvidas
@@ -17,7 +14,7 @@ Objetivo: Reduzir o tempo de entrega e otimizar operações da fabrica de pizzas
 
 
 Dentre os principais problemas estão:
-Comunicação, a franquia entrega itens do pedido errados
-Consistencia, atrasos na entrega dos pedidos
-Falta de informação, tanto o cliente quanto a pizzaria não sabem exatamente o estado do seu pedido
+Má comunicação, a franquia entrega itens do pedido errados e por consequencia gera um aumento do tempo de entrega
+Inconsistencia, atrasos na entrega dos pedidos
+Falta de informação, tanto o cliente quanto a pizzaria não sabem exatamente o estado do pedido
 
