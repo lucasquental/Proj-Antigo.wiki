@@ -1,20 +1,40 @@
-Grupo composto por: 
-31852319 Lucas Quental- lucas.quental.001@gmail.com
-41827368 Bernardo Galvão - bgalvaods@gmail.com
-31876961 Guilherme Naboa- guilhermenaboa31@gmail.com
+**Grupo:**
+- 31852319 Lucas Quental- lucas.quental.001@gmail.com
+- 41827368 Bernardo Galvão - bgalvaods@gmail.com
+- 31876961 Guilherme Naboa- guilhermenaboa31@gmail.com
 
-Objetivo: Reduzir o tempo de entrega e otimizar operações da fabrica de pizzas.
+# **Objetivos principais do sistema proposto:** 
+- Otimizar os processos da pizzaria, de maneira a reduzir o tempo de entrega;
+- Reduzir a inconsistência dos dados que fluem pelo sistema; 
+- Organizar a comunicação entre as partes do sistema;
+- Coletar informações relevantes ignoradas pelo sistema atual; 
+- Calcular automaticamente o valor de cada pedido, assim como o subtotal, as taxas e o total; 
+- Decidir automaticamente, baseado em prioridade e horário, o próximo pedido a ser atendido; 
+- Decidir automaticamente, baseado no local do pedido, a franquia para qual o pedido será enviado; 
+- Implementar funcionalidade para a avaliação do desempenho dos funcionários;
+- Otimizar a comunicação entre o sistema e o financeiro da pizzaria.
 
- A Pizza-Express é uma cadeia de 40 lojas, para realizar suas operação são necessarios:
-- Itens e preços
-- Taxas envolvidas
-- Informação sobre atendentes,franquias e clientes
-- Iventário das franquias
-- Pedido e seu estado
+## **Problemas no sistema atual:**
+- Inconsistência e omissão de informações trocadas por e-mail entre atendentes e franquias;
+- Comunicação entre atendentes e franquias muito demorada;
+- Inconsistência nos números dos pedidos, devido ao método de criação do mesmo; 
+- Omissão da ordem dos pedidos; 
+- Falta de comunicação entre as partes do sistema e a funcionalidade de acompanhar o pedido, que a faz ser demorada e inconsistente; 
+- Método de decisão da escolha da franquia muito demorado;
 
+## **Possíveis soluções:**
+- Padronizar a comunicação entre atendentes e franquias; 
+- Otimizar a comunicação entre atendentes e franquias;
+- Padronizar a criação dos números dos pedidos; 
+- Otimizar o fluxo de informações do acompanhamento do pedido; 
+- Implementar cálculos automáticos para decisões baseadas em números.
 
-Dentre os principais problemas estão:
-Má comunicação, a franquia entrega itens do pedido errados e por consequencia gera um aumento do tempo de entrega
-Inconsistencia, atrasos na entrega dos pedidos
-Falta de informação, tanto o cliente quanto a pizzaria não sabem exatamente o estado do pedido
-
+## **Dados a serem registrados pelo sistema:**
+- Itens; 
+- Preços;
+- Taxas;
+- Informações sobre atendentes;
+- Informações sobre franquias; 
+- Informações sobre clientes;
+- Inventário de cada franquia;
+- Informações sobre o pedido.
