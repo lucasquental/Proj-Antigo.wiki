@@ -1,1 +1,1 @@
-[Documento de Especificação de Caso de Uso - Franquia](https://github.com/lucasquental/Proj-Software/blob/master/Caso%20de%20Uso%20Franquia.docx)
+[Documento de Especificação de Caso de Uso - Franquia](https://github.com/lucasquental/Proj-Software/blob/master/Caso%20de%20Uso%20Franquia.docx)![](https://github.com/lucasquental/Proj-Software/blob/master/Pag1.png)![](https://github.com/lucasquental/Proj-Software/blob/master/Pag2.png)
