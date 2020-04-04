@@ -1,0 +1,1 @@
+[Especificação de casos de uso - Cliente/Atendente](https://github.com/lucasquental/Proj-Software/blob/master/Caso%20de%20Uso%20Cliente.docx)
