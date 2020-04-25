@@ -1,1 +1,1 @@
-![](https://github.com/lucasquental/Proj-Software/blob/lucasquental-patch/Telas%20Projeto%20de%20Software.png)
+Lucas Quental ![](https://github.com/lucasquental/Proj-Software/blob/lucasquental-patch/Telas%20Projeto%20de%20Software.png)
