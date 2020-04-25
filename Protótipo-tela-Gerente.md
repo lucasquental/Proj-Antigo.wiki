@@ -1,1 +1,1 @@
-![](https://github.com/lucasquental/Proj-Software/pull/2#issue-408833319)
+![](https://github.com/lucasquental/Proj-Software/blob/master/Prot%C3%B3tipo%20Gerente.png)
