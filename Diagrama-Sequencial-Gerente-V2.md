@@ -1,0 +1,1 @@
+![](https://github.com/lucasquental/Proj-Software/blob/master/SequenceDiagram1.png)
